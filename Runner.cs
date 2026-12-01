@@ -81,7 +81,7 @@ namespace MiniGameHelper
 			this.markers = 0;
 			this.turtleLogging = layout.Kind == GameKind.Turtle;
 			this.stopReason = "user_stop";
-			this.thread = new Thread(delegate
+			this.thread = new Thread(delegate()
 			{
 				this.Run(target, layout, lead);
 			});

@@ -559,7 +559,7 @@ namespace MiniGameHelper
 				this.info.Text = "Chưa có điểm để lưu.";
 				return;
 			}
-			using (FileDialog fileDialog = (save ? new SaveFileDialog() : new OpenFileDialog()))
+			using (FileDialog fileDialog = (save ? (FileDialog)new SaveFileDialog() : new OpenFileDialog()))
 			{
 				fileDialog.Filter = "Tệp điểm ZION (*.jclick)|*.jclick";
 				fileDialog.DefaultExt = "jclick";
