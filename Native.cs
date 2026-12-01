@@ -117,7 +117,7 @@ namespace MiniGameHelper
 			Native.INPUT input = default(Native.INPUT);
 			input.type = 1U;
 			input.u.ki.scan = num;
-			input.u.ki.vk = ((num == 0) ? vk : 0);
+			input.u.ki.vk = (ushort)((num == 0) ? vk : 0);
 			input.u.ki.flags = ((num == 0) ? 0U : 8U) | (up ? 2U : 0U);
 			if (Native.SendInput(1U, new Native.INPUT[] { input }, Marshal.SizeOf(typeof(Native.INPUT))) != 1U)
 			{
